@@ -399,3 +399,73 @@ h1 {
 .hero {
   position: relative;
 }
+.featured-project {
+  padding: 70px 8%;
+  background: #070b14;
+  border-top: 1px solid rgba(56, 189, 248, 0.12);
+  border-bottom: 1px solid rgba(56, 189, 248, 0.12);
+}
+
+.featured-project h2 {
+  font-size: 42px;
+  margin-bottom: 18px;
+}
+
+.featured-project p {
+  max-width: 750px;
+  color: #cbd5e1;
+  font-size: 19px;
+}
+
+.featured-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.featured-details span {
+  background: rgba(15, 23, 42, 0.85);
+  border-left: 3px solid #38bdf8;
+  color: #dbeafe;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.featured-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 28px;
+}
+.featured-project {
+  padding: 80px 8%;
+  background:
+    radial-gradient(circle at right, rgba(56, 189, 248, 0.12), transparent 35%),
+    #070b14;
+  border-top: 1px solid rgba(56, 189, 248, 0.12);
+  border-bottom: 1px solid rgba(56, 189, 248, 0.12);
+}
+
+.featured-project h2 {
+  font-size: 48px;
+  line-height: 1.1;
+  margin-bottom: 22px;
+}
+
+.featured-project p {
+  max-width: 780px;
+  color: #cbd5e1;
+  font-size: 20px;
+}
+
+.featured-details span {
+  background: rgba(15, 23, 42, 0.9);
+  border-left: 4px solid #38bdf8;
+  box-shadow: -8px 0 18px rgba(56, 189, 248, 0.08);
+}
+
+.featured-links .btn {
+  margin-top: 10px;
+}
