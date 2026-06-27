@@ -282,9 +282,9 @@
       <div class="projects-grid">
         <article class="project-card">
           <h3 class="project-title">
-  <i class="fa-solid fa-laptop-code"></i>
-  Portfolio Website
-</h3>
+            <i class="fa-solid fa-laptop-code"></i>
+            Portfolio Website
+          </h3>
           <p>
             A professional portfolio built with HTML and CSS to showcase my IT background,
             school progress, technical projects, and cybersecurity goals.
@@ -311,9 +311,9 @@
 
         <article class="project-card">
           <h3 class="project-title">
-  <i class="fa-solid fa-chart-line"></i>
-  Bill Tracker Web App
-</h3>
+            <i class="fa-solid fa-chart-line"></i>
+            Bill Tracker Web App
+          </h3>
           <p>
             A personal finance tracker with login, income and bill forms, monthly calendar view,
             and real-time summaries using React and Firebase.
@@ -339,9 +339,9 @@
 
         <article class="project-card">
           <h3 class="project-title">
-  <i class="fa-solid fa-lock"></i>
-  Password Manager
-</h3>
+            <i class="fa-solid fa-lock"></i>
+            Password Manager
+          </h3>
           <p>
             A password-focused class project built while learning JavaScript, user input,
             and basic security-focused application ideas.
@@ -505,6 +505,26 @@
   <footer class="footer">
     <p>© 2024 Ron McCune. // Crafted with 💻 & ☕ by ByteShifter</p>
   </footer>
+  <script>
+  const menuButton = document.querySelector(".menu-toggle");
+  const nav = document.querySelector(".nav");
+  const menuIcon = menuButton.querySelector("i");
+
+  menuButton.addEventListener("click", () => {
+    const open = nav.classList.toggle("menu-open");
+    menuButton.setAttribute("aria-expanded", open);
+    menuIcon.classList.toggle("fa-bars", !open);
+    menuIcon.classList.toggle("fa-xmark", open);
+  });
+
+  document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+      nav.classList.remove("menu-open");
+      menuButton.setAttribute("aria-expanded", "false");
+      menuIcon.className = "fa-solid fa-bars";
+    });
+  });
+</script>
 </body>
 
 </html>
