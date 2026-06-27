@@ -26,6 +26,7 @@
       <a href="index.html#experience">Experience</a>
       <a href="index.html#projects">Projects</a>
       <a href="index.html#homelab">Home Lab</a>
+      <a href="index.html#education">Education</a>
       <a href="index.html#certifications">Certifications</a>
       <a href="index.html#contact">Contact</a>
       <a href="Ron_McCune_Cybersecurity_Resume_2026.pdf" download>Resume</a>
@@ -57,13 +58,9 @@
     <section class="projects-showcase">
 
       <article class="featured-case">
-        <div class="featured-visual">
-          <i class="fa-solid fa-chart-line"></i>
-        </div>
-
         <div class="featured-content">
           <p class="project-type">Featured Project</p>
-          <h2>Bill Tracker Web App</h2>
+          <h2><i class="fa-solid fa-chart-line"></i> Bill Tracker Web App</h2>
 
           <p>
             A personal finance tracker built with React and Firebase. This project includes user login,
@@ -118,12 +115,8 @@
       <section class="compact-project-grid">
 
         <article class="compact-project-card">
-          <div class="compact-icon">
-            <i class="fa-solid fa-lock"></i>
-          </div>
-
           <p class="project-type">Security-Focused Class Project</p>
-          <h2>Password Manager</h2>
+          <h2><i class="fa-solid fa-lock"></i> Password Manager</h2>
 
           <p>
             A password-focused project built while learning user input, form handling,
@@ -157,12 +150,8 @@
         </article>
 
         <article class="compact-project-card">
-          <div class="compact-icon">
-            <i class="fa-solid fa-gamepad"></i>
-          </div>
-
           <p class="project-type">JavaScript Practice</p>
-          <h2>Hangman Game</h2>
+          <h2><i class="fa-solid fa-gamepad"></i> Hangman Game</h2>
 
           <p>
             A browser game built to practice JavaScript logic, random word selection,
@@ -194,12 +183,8 @@
         </article>
 
         <article class="compact-project-card">
-          <div class="compact-icon">
-            <i class="fa-solid fa-plus-minus"></i>
-          </div>
-
           <p class="project-type">JavaScript Practice</p>
-          <h2>Addition Game</h2>
+          <h2><i class="fa-solid fa-plus-minus"></i> Addition Game</h2>
 
           <p>
             A simple math game built to practice random questions, answer checking,
@@ -232,12 +217,8 @@
         </article>
 
         <article class="compact-project-card">
-          <div class="compact-icon">
-            <i class="fa-solid fa-calculator"></i>
-          </div>
-
           <p class="project-type">JavaScript Practice</p>
-          <h2>Calculator</h2>
+          <h2><i class="fa-solid fa-calculator"></i> Calculator</h2>
 
           <p>
             A calculator project built while learning input handling, button controls,
@@ -270,12 +251,8 @@
         </article>
 
         <article class="compact-project-card">
-          <div class="compact-icon">
-            <i class="fa-solid fa-dice"></i>
-          </div>
-
           <p class="project-type">JavaScript Practice</p>
-          <h2>Dice Game</h2>
+          <h2><i class="fa-solid fa-dice"></i> Dice Game</h2>
 
           <p>
             A small game project built to practice random results, simple game behavior,
@@ -308,12 +285,8 @@
         </article>
 
         <article class="compact-project-card">
-          <div class="compact-icon">
-            <i class="fa-solid fa-clipboard-check"></i>
-          </div>
-
           <p class="project-type">Class Project</p>
-          <h2>Grade Calculator</h2>
+          <h2><i class="fa-solid fa-clipboard-check"></i> Grade Calculator</h2>
 
           <p>
             A class project built to practice forms, input values, grade calculations,
@@ -346,12 +319,8 @@
         </article>
 
         <article class="compact-project-card">
-          <div class="compact-icon">
-            <i class="fa-solid fa-laptop-code"></i>
-          </div>
-
           <p class="project-type">Portfolio Project</p>
-          <h2>Portfolio Website</h2>
+          <h2><i class="fa-solid fa-laptop-code"></i> Portfolio Website</h2>
 
           <p>
             A professional portfolio website built to showcase my IT support experience,
@@ -390,6 +359,27 @@
   <footer class="footer">
     <p>© 2024 Ron McCune. // Crafted with 💻 & ☕ by ByteShifter</p>
   </footer>
+
+  <script>
+    const menuButton = document.querySelector(".menu-toggle");
+    const nav = document.querySelector(".nav");
+    const menuIcon = menuButton.querySelector("i");
+
+    menuButton.addEventListener("click", () => {
+      const open = nav.classList.toggle("menu-open");
+      menuButton.setAttribute("aria-expanded", open);
+      menuIcon.classList.toggle("fa-bars", !open);
+      menuIcon.classList.toggle("fa-xmark", open);
+    });
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.addEventListener("click", () => {
+        nav.classList.remove("menu-open");
+        menuButton.setAttribute("aria-expanded", "false");
+        menuIcon.className = "fa-solid fa-bars";
+      });
+    });
+  </script>
 </body>
 
 </html>
