@@ -631,6 +631,7 @@ h1 {
 }
 
 @media (max-width: 600px) {
+
   .hero-buttons,
   .contact-links,
   .project-links,
@@ -682,6 +683,7 @@ h1 {
     transition: none;
   }
 }
+
 .project-type {
   color: #38bdf8 !important;
   font-size: 14px !important;
@@ -711,6 +713,7 @@ h1 {
   cursor: not-allowed;
   pointer-events: none;
 }
+
 /* Final Projects Page Compact 4-Column Fix */
 
 @media (min-width: 1200px) {
@@ -777,6 +780,7 @@ h1 {
     font-size: 11px;
   }
 }
+
 /* Premium Projects Page Layout */
 
 .projects-showcase {
@@ -1007,6 +1011,7 @@ h1 {
     min-height: auto;
   }
 }
+
 /* Complete Mobile Polish */
 
 .menu-toggle {
@@ -1223,6 +1228,7 @@ h1 {
     gap: 14px;
   }
 }
+
 /* Final Mobile Corrections */
 
 @media (max-width: 600px) {
@@ -1354,6 +1360,7 @@ h1 {
 }
 
 @media (max-width: 380px) {
+
   .hero-buttons,
   .contact-links {
     grid-template-columns: 1fr;
@@ -1363,6 +1370,7 @@ h1 {
     grid-column: auto;
   }
 }
+
 /* Compact Separate Projects Page on Mobile */
 
 @media (max-width: 600px) {
@@ -1487,6 +1495,7 @@ h1 {
     padding-top: 12px;
   }
 }
+
 /* Compact Homepage Projects Section */
 
 @media (max-width: 600px) {
@@ -1499,7 +1508,7 @@ h1 {
     margin-bottom: 12px;
   }
 
-  #projects > p,
+  #projects>p,
   #projects .section-intro {
     font-size: 14px;
     line-height: 1.5;
