@@ -1609,3 +1609,24 @@ h1 {
     min-height: 350px;
   }
 }
+/* Earned Certification */
+
+.cert-status.certified {
+  color: #86efac;
+  background: rgba(34, 197, 94, 0.12);
+  border: 1px solid rgba(34, 197, 94, 0.35);
+  margin-bottom: 14px;
+}
+
+.cert-card:has(.cert-status.certified) {
+  border-left-color: #22c55e;
+}
+
+.cert-card:has(.cert-status.certified):hover {
+  border-left-color: #86efac;
+  box-shadow: -12px 0 30px rgba(34, 197, 94, 0.18);
+}
+
+.cert-card .small-btn {
+  margin-top: 16px;
+}
