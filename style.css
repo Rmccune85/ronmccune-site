@@ -1634,6 +1634,10 @@ h1 {
 
 .earned-cert-grid {
   margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(0, 650px));
+  gap: 22px;
+
 }
 
 .earned-cert-content {
