@@ -441,6 +441,7 @@
     </section>
 
     
+
 <section id="certifications" class="section">
   <p class="section-tag">Certifications</p>
   <h2>Professional certifications.</h2>
@@ -450,44 +451,62 @@
     career in IT infrastructure, networking, and cybersecurity.
   </p>
 
-  <div class="cert-grid">
+  <!-- Earned Certifications -->
+  <h3 class="subheading">Earned Certifications</h3>
 
-    <article class="cert-card">
-      <h3><i class="fa-solid fa-network-wired"></i> CompTIA Network+</h3>
-      <p class="cert-status certified">Certified</p>
-      <p>Exam: N10-009</p>
-      <p>Earned: December 1, 2026</p>
-      <p>Expires: December 1, 2029</p>
-      <button type="button" class="small-btn"
-  onclick="navigator.clipboard.writeText('c8c4d87053a04daa8e5fee45543012cc').then(() => this.textContent = 'Code Copied!')">
-  <i class="fa-solid fa-copy"></i>
-  Copy Verification Code
-</button>
-      <a href="https://verify.comptia.org"
-         target="_blank"
-         rel="noopener noreferrer"
-         class="small-btn">
-        <i class="fa-solid fa-circle-check"></i> Verify Certification
-      </a>
+  <div class="earned-cert-grid">
+    <article class="cert-card earned-cert">
+      <div class="earned-cert-content">
+        <div class="cert-icon">
+          <i class="fa-solid fa-certificate"></i>
+        </div>
+
+        <div class="cert-details">
+          <h3>CompTIA Network+ ce</h3>
+          <p class="cert-status certified">Certified</p>
+          <p>Exam: N10-009</p>
+          <p>Issued: December 1, 2026</p>
+          <p>Expires: December 1, 2029</p>
+        </div>
+      </div>
+
+      <div class="cert-actions">
+        <button type="button" class="small-btn secondary-small"
+          onclick="navigator.clipboard.writeText('c8c4d87053a04daa8e5fee45543012cc').then(() => this.textContent = 'Code Copied!').catch(() => alert('Unable to copy verification code.'))">
+          Copy Verification Code
+        </button>
+
+        <a href="https://verify.comptia.org"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="small-btn">
+          Verify Certification
+        </a>
+      </div>
     </article>
+  </div>
 
+  <!-- Future Certifications -->
+  <h3 class="subheading">Future Certifications</h3>
+
+  <div class="future-cert-grid">
     <article class="cert-card">
-      <h3><i class="fa-solid fa-certificate"></i> CompTIA A+</h3>
+      <h3>CompTIA A+</h3>
       <p class="cert-status planned">Planned</p>
     </article>
 
     <article class="cert-card">
-      <h3><i class="fa-solid fa-shield-halved"></i> CompTIA Security+</h3>
+      <h3>CompTIA Security+</h3>
       <p class="cert-status planned">Planned</p>
     </article>
 
     <article class="cert-card">
-      <h3><i class="fa-solid fa-route"></i> Cisco CCNA</h3>
+      <h3>Cisco CCNA</h3>
       <p class="cert-status future">Future Goal</p>
     </article>
-
   </div>
 </section>
+
 
 
     <section id="contact" class="section contact-section">
