@@ -1630,3 +1630,27 @@ h1 {
 .cert-card .small-btn {
   margin-top: 16px;
 }
+/* Official CompTIA Certification Logo */
+
+.cert-icon {
+  width: 150px;
+  height: 150px;
+  background: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 15px;
+}
+
+.cert-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+@media (max-width: 600px) {
+  .cert-icon {
+    width: 100px;
+    height: 100px;
+    padding: 10px;
+  }
+}
